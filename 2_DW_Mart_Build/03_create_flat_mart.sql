@@ -27,6 +27,7 @@ SELECT
     -- Company Dimensions Fields
     cd.company_id,
     cd.name AS company_name,
+    -- Skills Dimensions Fields
     ARRAY_AGG(
         STRUCT_PACK(
             type := sd.type,
